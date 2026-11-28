@@ -3,31 +3,32 @@
 {% set description_text = _('View and download files, etc., with advanced features and a simple, efficient user
 interface.') %}
 <!DOCTYPE html>
-<html dir="{{ltr}}" lang="{{lang}}">
+<html lang="{{ lang }}" dir="{{ ltr }}">
 
 <head>
   <meta charset="UTF-8">
-  <title>{{_("Directory Listing")}}</title>
+  <title>{{ _("Directory Listing") }}</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="title" content="{{_('Directory Listing')}} - {{' '.join(request.host.split(':')[0].split('.')[:-1])}}">
+  <meta name="title"
+    content="{{ _('Directory Listing') }} - {{ ' '.join(request.host.split(':')[0].split('.')[:-1]) }}">
   <meta name="description" content="{{ description_text }}">
-  <meta name="theme-color" content="{{theme_color}}">
+  <meta name="theme-color" content="{{ getenv('THEME_COLOR') }}">
   <meta property="og:title"
-    content="{{_('Directory Listing')}} - {{' '.join(request.host.split(':')[0].split('.')[:-1])}}">
+    content="{{ _('Directory Listing') }} - {{ ' '.join(request.host.split(':')[0].split('.')[:-1]) }}">
   <meta property="og:description"
-    content="{{_('View and download files, etc., with advanced features and a simple, efficient user interface.')}}">
+    content="{{ _('View and download files, etc., with advanced features and a simple, efficient user interface.') }}">
   <meta property="og:type" content="article">
-  <meta property="og:url" content="{{request.url_root}}">
-  <meta property="og:image" content="{{favicon}}">
-  <meta property="og:site_name" content="{{' '.join(request.host.split(':')[0].split('.')[:-1])}}">
-  <meta property="og:locale" content="{{lang}}">
+  <meta property="og:url" content="{{ request.url_root }}">
+  <meta property="og:image" content="{{ getenv('FAVICON') }}">
+  <meta property="og:site_name" content="{{ ' '.join(request.host.split(':')[0].split('.')[:-1]) }}">
+  <meta property="og:locale" content="{{ lang }}">
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "ItemList",
-      "name": "{{_('Directory Listing')}}",
+      "name": "{{ _('Directory Listing') }}",
       "itemListElement": [
         {% for file in file_list %}
         {
@@ -51,7 +52,7 @@ interface.') %}
     }
 
     body {
-      font-family: "{{ font_family }}";
+      font-family: "{{ getenv('FONT_FAMILY') }}";
       font-size: 1rem;
       background: #f9f9f9;
       color: #333;
@@ -172,29 +173,29 @@ interface.') %}
 
 <body>
   <header>
-    <h1>{{_("Directory Listing")}}</h1>
+    <h1>{{ _("Directory Listing") }}</h1>
   </header>
   <main>
     <div class="search-bar">
-      <input type="search" oninput="filterTable(this.value)" placeholder="{{Search}}">
+      <input type="search" oninput="filterTable(this.value)" placeholder="{{ Search }}">
     </div>
     <div class="table-container">
       <table>
         <thead>
           <tr>
-            <th>{{_("File")}}</th>
-            <th onclick="sortTable(1)">{{_("Name")}}</th>
-            <th onclick="sortTable(2)">{{_("Size")}}</th>
-            <th onclick="sortTable(3)">{{_("Last Modified")}}</th>
+            <th>{{ _("File") }}</th>
+            <th onclick="sortTable(1)">{{ _("Name") }}</th>
+            <th onclick="sortTable(2)">{{ _("Size") }}</th>
+            <th onclick="sortTable(3)">{{ _("Last Modified") }}</th>
           </tr>
         </thead>
         <tbody id="fileTableBody">
           {% for file in file_list %}
           <tr>
-            <td><i class="{{file.icon}}"></i></td>
-            <td><a href="{{file.link}}">{{file.name}}</a></td>
-            <td>{{file.size}}</td>
-            <td><time datetime="{{file.date}}">{{file.date}}</time></td>
+            <td><i class="{{ file.icon }}"></i></td>
+            <td><a href="{{ file.link }}">{{ file.name }}</a></td>
+            <td>{{ file.size }}</td>
+            <td><time datetime="{{ file.date }}">{{ file.date }}</time></td>
           </tr>
           {% endfor %}
         </tbody>

@@ -16,6 +16,7 @@ from utils.i18n import get_translator
 load_dotenv(".env")
 
 app: Flask = Flask(__name__, static_folder="assets")
+app.jinja_env.globals["getenv"] = os.getenv
 app.add_url_rule("/favicon.ico", endpoint="favicon", redirect_to=os.getenv("FAVICON"))
 app.add_url_rule(
     "/",
