@@ -13,23 +13,23 @@ msgstr "rtl"
 msgid "Search..."
 msgstr "Shintja..."
 
-#: templates/index.html:10 templates/index.html:175
+#: templates/index.html:10 templates/index.html:176
 msgid "Directory Listing"
 msgstr "Oshikola sha mapuka"
 
-#: templates/index.html:185
+#: templates/index.html:186
 msgid "File"
 msgstr "File"
 
-#: templates/index.html:186
+#: templates/index.html:187
 msgid "Name"
 msgstr "Otu"
 
-#: templates/index.html:187
+#: templates/index.html:188
 msgid "Size"
 msgstr "Onda"
 
-#: templates/index.html:188
+#: templates/index.html:189
 msgid "Last Modified"
 msgstr "Oshilongo shilonga"
 

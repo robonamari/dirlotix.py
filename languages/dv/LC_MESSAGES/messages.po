@@ -13,23 +13,23 @@ msgstr "rtl"
 msgid "Search..."
 msgstr "ހަމަޖެން..."
 
-#: templates/index.html:10 templates/index.html:175
+#: templates/index.html:10 templates/index.html:176
 msgid "Directory Listing"
 msgstr "ދެކޮށް ހަމަޖެން"
 
-#: templates/index.html:185
+#: templates/index.html:186
 msgid "File"
 msgstr "ފައިލެއް"
 
-#: templates/index.html:186
+#: templates/index.html:187
 msgid "Name"
 msgstr "ނަމް"
 
-#: templates/index.html:187
+#: templates/index.html:188
 msgid "Size"
 msgstr "މެންތް"
 
-#: templates/index.html:188
+#: templates/index.html:189
 msgid "Last Modified"
 msgstr "ފައިލެއް ދިން މަލާމަ"
 

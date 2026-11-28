@@ -13,23 +13,23 @@ msgstr "ltr"
 msgid "Search..."
 msgstr "தேடு..."
 
-#: templates/index.html:10 templates/index.html:175
+#: templates/index.html:10 templates/index.html:176
 msgid "Directory Listing"
 msgstr "கோப்புறை பட்டியல்"
 
-#: templates/index.html:185
+#: templates/index.html:186
 msgid "File"
 msgstr "கோப்பு"
 
-#: templates/index.html:186
+#: templates/index.html:187
 msgid "Name"
 msgstr "பெயர்"
 
-#: templates/index.html:187
+#: templates/index.html:188
 msgid "Size"
 msgstr "பரிமாணம்"
 
-#: templates/index.html:188
+#: templates/index.html:189
 msgid "Last Modified"
 msgstr "இறுதி மாற்றம்"
 

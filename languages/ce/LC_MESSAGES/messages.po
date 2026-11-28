@@ -13,23 +13,23 @@ msgstr "rtl"
 msgid "Search..."
 msgstr "Лахар..."
 
-#: templates/index.html:10 templates/index.html:175
+#: templates/index.html:10 templates/index.html:176
 msgid "Directory Listing"
 msgstr "Директори тасарар"
 
-#: templates/index.html:185
+#: templates/index.html:186
 msgid "File"
 msgstr "Файл"
 
-#: templates/index.html:186
+#: templates/index.html:187
 msgid "Name"
 msgstr "Цlер"
 
-#: templates/index.html:187
+#: templates/index.html:188
 msgid "Size"
 msgstr "Доьзал"
 
-#: templates/index.html:188
+#: templates/index.html:189
 msgid "Last Modified"
 msgstr "Йухъах долу"
 

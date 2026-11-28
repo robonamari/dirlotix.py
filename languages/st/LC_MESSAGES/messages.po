@@ -13,23 +13,23 @@ msgstr "ltr"
 msgid "Search..."
 msgstr "Batla..."
 
-#: templates/index.html:10 templates/index.html:175
+#: templates/index.html:10 templates/index.html:176
 msgid "Directory Listing"
 msgstr "Lethathamo la direkteri"
 
-#: templates/index.html:185
+#: templates/index.html:186
 msgid "File"
 msgstr "Faele"
 
-#: templates/index.html:186
+#: templates/index.html:187
 msgid "Name"
 msgstr "Lebitso"
 
-#: templates/index.html:187
+#: templates/index.html:188
 msgid "Size"
 msgstr "Boholo"
 
-#: templates/index.html:188
+#: templates/index.html:189
 msgid "Last Modified"
 msgstr "Phetoho ea ho qetela"
 

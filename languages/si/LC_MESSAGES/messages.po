@@ -13,23 +13,23 @@ msgstr "ltr"
 msgid "Search..."
 msgstr "සොයන්න..."
 
-#: templates/index.html:10 templates/index.html:175
+#: templates/index.html:10 templates/index.html:176
 msgid "Directory Listing"
 msgstr "බැරන් ලැයිස්තු"
 
-#: templates/index.html:185
+#: templates/index.html:186
 msgid "File"
 msgstr "ගොනුව"
 
-#: templates/index.html:186
+#: templates/index.html:187
 msgid "Name"
 msgstr "නාමය"
 
-#: templates/index.html:187
+#: templates/index.html:188
 msgid "Size"
 msgstr "ප්‍රමාණය"
 
-#: templates/index.html:188
+#: templates/index.html:189
 msgid "Last Modified"
 msgstr "අවසන් සංශෝධනය"
 

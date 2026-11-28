@@ -13,23 +13,23 @@ msgstr "ltr"
 msgid "Search..."
 msgstr "Gözle..."
 
-#: templates/index.html:10 templates/index.html:175
+#: templates/index.html:10 templates/index.html:176
 msgid "Directory Listing"
 msgstr "Katalok sanawy"
 
-#: templates/index.html:185
+#: templates/index.html:186
 msgid "File"
 msgstr "Faýl"
 
-#: templates/index.html:186
+#: templates/index.html:187
 msgid "Name"
 msgstr "Ady"
 
-#: templates/index.html:187
+#: templates/index.html:188
 msgid "Size"
 msgstr "Ölçegi"
 
-#: templates/index.html:188
+#: templates/index.html:189
 msgid "Last Modified"
 msgstr "Soňky üýtgeşiklik"
 

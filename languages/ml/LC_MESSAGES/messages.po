@@ -13,23 +13,23 @@ msgstr "ltr"
 msgid "Search..."
 msgstr "തിരയുക..."
 
-#: templates/index.html:10 templates/index.html:175
+#: templates/index.html:10 templates/index.html:176
 msgid "Directory Listing"
 msgstr "ഡയരക്ടറി ലിസ്റ്റിംഗ്"
 
-#: templates/index.html:185
+#: templates/index.html:186
 msgid "File"
 msgstr "ഫയല്"
 
-#: templates/index.html:186
+#: templates/index.html:187
 msgid "Name"
 msgstr "പേര്"
 
-#: templates/index.html:187
+#: templates/index.html:188
 msgid "Size"
 msgstr "വലുപ്പം"
 
-#: templates/index.html:188
+#: templates/index.html:189
 msgid "Last Modified"
 msgstr "അടുത്തമായി തിരുത്തിയത്"
 

@@ -13,23 +13,23 @@ msgstr "rtl"
 msgid "Search..."
 msgstr "جستجو..."
 
-#: templates/index.html:10 templates/index.html:175
+#: templates/index.html:10 templates/index.html:176
 msgid "Directory Listing"
 msgstr "لیست پوشه ها"
 
-#: templates/index.html:185
+#: templates/index.html:186
 msgid "File"
 msgstr "فایل"
 
-#: templates/index.html:186
+#: templates/index.html:187
 msgid "Name"
 msgstr "نام"
 
-#: templates/index.html:187
+#: templates/index.html:188
 msgid "Size"
 msgstr "اندازه"
 
-#: templates/index.html:188
+#: templates/index.html:189
 msgid "Last Modified"
 msgstr "آخرین تغییر"
 

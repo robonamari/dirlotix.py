@@ -13,23 +13,23 @@ msgstr "ltr"
 msgid "Search..."
 msgstr "گەڕان..."
 
-#: templates/index.html:10 templates/index.html:175
+#: templates/index.html:10 templates/index.html:176
 msgid "Directory Listing"
 msgstr "لیستی بوخچەکان"
 
-#: templates/index.html:185
+#: templates/index.html:186
 msgid "File"
 msgstr "پەڕگە"
 
-#: templates/index.html:186
+#: templates/index.html:187
 msgid "Name"
 msgstr "ناو"
 
-#: templates/index.html:187
+#: templates/index.html:188
 msgid "Size"
 msgstr "قەبارە"
 
-#: templates/index.html:188
+#: templates/index.html:189
 msgid "Last Modified"
 msgstr "دوایین گۆڕانکاری"
 

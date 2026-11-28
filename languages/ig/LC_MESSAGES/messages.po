@@ -13,23 +13,23 @@ msgstr "ltr"
 msgid "Search..."
 msgstr "Chọọ..."
 
-#: templates/index.html:10 templates/index.html:175
+#: templates/index.html:10 templates/index.html:176
 msgid "Directory Listing"
 msgstr "Ndepụta ndekọ"
 
-#: templates/index.html:185
+#: templates/index.html:186
 msgid "File"
 msgstr "Faịlụ"
 
-#: templates/index.html:186
+#: templates/index.html:187
 msgid "Name"
 msgstr "Aha"
 
-#: templates/index.html:187
+#: templates/index.html:188
 msgid "Size"
 msgstr "Nha"
 
-#: templates/index.html:188
+#: templates/index.html:189
 msgid "Last Modified"
 msgstr "Mgbanwe ikpeazụ"
 
