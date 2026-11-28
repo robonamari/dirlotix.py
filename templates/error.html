@@ -1,18 +1,17 @@
 <!DOCTYPE html>
-<html dir="ltr" lang="en">
+<html lang="en" dir="ltr">
 
 <head>
   <meta charset="UTF-8">
-  <title>401 | Directory Listing</title>
+  <title>{{ error.code }} | Directory Listing</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex">
   <meta name="theme-color" content="#2f3242">
-  <meta property="og:title" content="401 | Directory Listing">
-  <meta property="og:description"
-    content="Unauthorized. Please check if you have the proper permissions to access this page.">
-  <meta property="og:image" content="{{request.url_root}}favicon.ico">
+  <meta property="og:title" content="{{ error.code }} | Directory Listing">
+  <meta property="og:description" content="{{ error.description }}">
+  <meta property="og:image" content="{{ request.url_root }}favicon.ico">
   <meta property="og:site_name" content="Directory Listing">
-  <link rel="icon" href="{{request.url_root}}favicon.ico" type="image/x-icon">
+  <link rel="icon" href="{{ request.url_root }}favicon.ico" type="image/x-icon">
   <style>
     *::before,
     *::after {
@@ -22,7 +21,7 @@
     }
 
     body {
-      font-family: Shabnam;
+      font-family: Shabnam, sans-serif;
       background-color: #2f3242;
       color: #fff;
       margin: 0;
@@ -154,27 +153,16 @@
       </g>
     </svg>
     <div class="message-box">
-      <h1>401</h1>
-      <p>Unauthorized</p>
+      <h1>{{ error.code }}</h1>
+      <p>{{ error.title }}</p>
       <div class="buttons-con">
         <div class="action-link-wrap">
-          <a class="link-back-button" onclick="history.back()">Go Back</a>
-          <a class="link-home-button" href="#" onclick="goToPreviousRoot()">Go to Home Page</a>
+          <a onclick="history.back()">Go Back</a>
+          <a href="{{ request.url_root }}">Go to Home Page</a>
         </div>
       </div>
     </div>
   </main>
-  <script defer>
-    function goToPreviousRoot() {
-      try {
-        const ref = document.referrer
-        location.href = ref ? new URL(ref).origin : ''
-        if (!ref) history.back()
-      } catch {
-        history.back()
-      }
-    }
-  </script>
 </body>
 
 </html>

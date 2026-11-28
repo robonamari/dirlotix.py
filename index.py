@@ -179,8 +179,8 @@ def download_file(requested_filename: str) -> Response:
 
 
 @app.errorhandler(HTTPException)
-def handle_error(exception: HTTPException) -> Response:
-    """Handle HTTP exceptions and render the appropriate error page.
+def handle_http_error(exception: HTTPException) -> Response:
+    """Handle all HTTP exceptions.
 
     Args:
         exception (HTTPException): The HTTP exception that was raised.
@@ -189,13 +189,16 @@ def handle_error(exception: HTTPException) -> Response:
         Response: The rendered error page with the corresponding status code.
 
     """
-    status_code: int = getattr(exception, "code", 500)
-    template_name: str = (
-        str(status_code) if status_code in {400, 401, 403, 404, 500, 503} else "500"
-    )
     return Response(
-        render_template(f"errors/{template_name}.html"),
-        status=status_code,
+        render_template(
+            "error.html",
+            error={
+                "code": exception.code or 500,
+                "title": exception.name,
+                "description": exception.description,
+            },
+        ),
+        status=exception.code or 500,
         mimetype="text/html",
     )
 
